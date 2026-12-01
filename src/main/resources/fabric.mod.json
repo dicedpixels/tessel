@@ -1,0 +1,22 @@
+{
+    "schemaVersion": 1,
+    "id": "tessel",
+    "version": "${version}",
+    "name": "Tessel",
+    "description": "Shared library for dicedpixels' mods.",
+    "authors": [
+        "dicedpixels"
+    ],
+    "contact": {
+        "sources": "https://github.com/dicedpixels/tessel/"
+    },
+    "license": "MIT",
+    "icon": "assets/tessel/icon.png",
+    "environment": "*",
+    "depends": {
+        "fabricloader": ">=0.20.1",
+        "minecraft": "~26.4-",
+        "java": ">=25",
+        "fabric-api": ">=0.167.1+26.4"
+    }
+}
