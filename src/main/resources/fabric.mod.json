@@ -13,6 +13,13 @@
     "license": "MIT",
     "icon": "assets/tessel/icon.png",
     "environment": "*",
+    "custom": {
+        "modmenu": {
+            "badges": [
+                "library"
+            ]
+        }
+    },
     "depends": {
         "fabricloader": ">=0.20.1",
         "minecraft": "~26.4-",
