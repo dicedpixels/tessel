@@ -21,7 +21,7 @@ Shared library for dicedpixels' mods.
     </tr>
 </table>
 
-## 🧰 Development
+## 🛠️ Development
 
 ### Usage
 
